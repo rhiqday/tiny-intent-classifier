@@ -1,0 +1,136 @@
+intent,phrase
+PLAY_MUSIC,putar lagu
+PLAY_MUSIC,putar musik
+PLAY_MUSIC,mainkan lagu
+PLAY_MUSIC,puterin musik dong
+PLAY_MUSIC,nyalain musik
+PLAY_MUSIC,play lagu
+PLAY_MUSIC,putarkan lagu ini
+PLAY_MUSIC,setel lagu
+PLAY_MUSIC,muterin lagu dong
+PLAY_MUSIC,aku mau dengar musik
+PLAY_MUSIC,puter musik
+PLAY_MUSIC,tolong putar lagu
+PLAY_MUSIC,nyalain lagu dong
+PLAY_MUSIC,play musik sekarang
+PAUSE_MUSIC,pause musik
+PAUSE_MUSIC,stop lagu
+PAUSE_MUSIC,berhentikan musik
+PAUSE_MUSIC,matiin musik
+PAUSE_MUSIC,musiknya stop dulu
+PAUSE_MUSIC,pause dulu
+PAUSE_MUSIC,hentikan lagu
+PAUSE_MUSIC,diemin musiknya
+PAUSE_MUSIC,stop dulu musiknya
+PAUSE_MUSIC,berhenti dulu lagunya
+NEXT_TRACK,lagu selanjutnya
+NEXT_TRACK,next lagu
+NEXT_TRACK,skip lagu ini
+NEXT_TRACK,ganti lagu
+NEXT_TRACK,lagu berikutnya dong
+NEXT_TRACK,next track
+NEXT_TRACK,skip aja lagunya
+NEXT_TRACK,ganti ke lagu lain
+NEXT_TRACK,lewatin lagu ini
+PREV_TRACK,lagu sebelumnya
+PREV_TRACK,balik lagu
+PREV_TRACK,putar ulang lagu tadi
+PREV_TRACK,kembali ke lagu sebelumnya
+PREV_TRACK,previous track
+PREV_TRACK,ulang lagu ini
+PREV_TRACK,balikin lagu tadi
+VOLUME_UP,kencangkan suara
+VOLUME_UP,volume naikin
+VOLUME_UP,suara lebih keras dong
+VOLUME_UP,naikin volume
+VOLUME_UP,kerasin dikit
+VOLUME_UP,volumenya kurang keras
+VOLUME_UP,tambah volume
+VOLUME_UP,keraskan suara
+VOLUME_DOWN,kecilkan suara
+VOLUME_DOWN,volume turunin
+VOLUME_DOWN,suara lebih pelan dong
+VOLUME_DOWN,turunin volume
+VOLUME_DOWN,pelanin dikit
+VOLUME_DOWN,volumenya kekencangan
+VOLUME_DOWN,kurangi volume
+VOLUME_DOWN,pelankan suara
+MUTE_AUDIO,mute suara
+MUTE_AUDIO,senyapkan audio
+MUTE_AUDIO,matikan semua suara
+MUTE_AUDIO,diemin semua suara
+MUTE_AUDIO,mode senyap
+MUTE_AUDIO,matiin suara total
+WIFI_ON,nyalakan wifi
+WIFI_ON,aktifkan wifi
+WIFI_ON,hidupin wifi
+WIFI_ON,wifi nyalain
+WIFI_OFF,matikan wifi
+WIFI_OFF,matiin wifi
+WIFI_OFF,wifi off aja
+WIFI_OFF,wifi matiin
+BLUETOOTH_ON,nyalakan bluetooth
+BLUETOOTH_ON,aktifkan bluetooth
+BLUETOOTH_ON,hidupin bluetooth
+BLUETOOTH_ON,bluetooth nyalain
+BLUETOOTH_OFF,matikan bluetooth
+BLUETOOTH_OFF,matiin bluetooth
+BLUETOOTH_OFF,bluetooth off aja
+BLUETOOTH_OFF,bluetooth matiin
+BRIGHTNESS_UP,terangkan layar
+BRIGHTNESS_UP,tambah kecerahan
+BRIGHTNESS_UP,tingkatkan brightness
+BRIGHTNESS_UP,layar kurang terang
+BRIGHTNESS_UP,naikin kecerahan layar
+BRIGHTNESS_UP,brightness naikin
+BRIGHTNESS_DOWN,redupkan layar
+BRIGHTNESS_DOWN,kurangi kecerahan
+BRIGHTNESS_DOWN,turunkan brightness
+BRIGHTNESS_DOWN,layar kesilauan
+BRIGHTNESS_DOWN,turunin kecerahan layar
+BRIGHTNESS_DOWN,brightness turunin
+SCREEN_OFF,matikan layar
+SCREEN_OFF,matiin layar
+SCREEN_OFF,layar off dulu
+SCREEN_OFF,layarnya matiin aja
+OPEN_CAMERA,buka kamera
+OPEN_CAMERA,aktifkan kamera belakang
+OPEN_CAMERA,tampilkan dashcam
+OPEN_CAMERA,buka kamera belakang
+OPEN_CAMERA,lihat kamera mundur
+OPEN_MAPS,buka maps
+OPEN_MAPS,buka google maps
+OPEN_MAPS,jalankan navigasi
+OPEN_MAPS,buka peta
+OPEN_MAPS,tampilkan navigasi
+OPEN_PHONE,buka telepon
+OPEN_PHONE,buka kontak
+OPEN_PHONE,lakukan panggilan
+OPEN_PHONE,buka menu telepon
+OPEN_PHONE,tampilkan telepon
+OPEN_SETTINGS,buka pengaturan
+OPEN_SETTINGS,buka settings
+OPEN_SETTINGS,tampilkan pengaturan sistem
+OPEN_SETTINGS,buka menu pengaturan
+CANCEL,batalkan perintah
+CANCEL,tutup dialog
+CANCEL,batal
+CANCEL,gajadi
+CANCEL,batalkan aja
+UNKNOWN,cuaca hari ini gimana
+UNKNOWN,apa kabar
+UNKNOWN,jam berapa sekarang
+UNKNOWN,ceritain sesuatu dong
+UNKNOWN,kamu siapa
+UNKNOWN,kenapa langit biru
+UNKNOWN,gimana caranya ganti oli
+UNKNOWN,rekomendasi tempat makan
+UNKNOWN,berapa jarak ke jakarta
+UNKNOWN,apa itu artinya
+UNKNOWN,telepon budi
+UNKNOWN,arahkan ke rumah
+UNKNOWN,kirim pesan ke ibu
+UNKNOWN,cari pom bensin terdekat
+UNKNOWN,apakah jalanan macet
+UNKNOWN,putar lagu genre pop
+UNKNOWN,ingatkan saya nanti

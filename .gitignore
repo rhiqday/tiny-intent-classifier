@@ -1,0 +1,6 @@
+*.tflite
+labels.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
